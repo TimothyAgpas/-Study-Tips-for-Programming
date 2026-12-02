@@ -1,6 +1,6 @@
 # Study-Tips-for-Programming
 A beginner-friendly guide containing programming study tips and helpful learning resources.
-Programming helps develop problem-solving skills.
+Programming helps develop problem-solving skills and logical thinking.
 ## Git Best Practices
 Here are some tips for using Git effectively:
 1. Commit changes regularly.
