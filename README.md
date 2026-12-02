@@ -1,5 +1,5 @@
 # -Study-Tips-for-Programming
-    A beginner-friendly guide containing programming study tips and helpful learning resources. Programming improves logical thinking and problem-solving skills.
+    A beginner-friendly guide containing programming study tips and helpful learning resources.
 
 ## Git Best Practices
 1. Commit changes regularly.
